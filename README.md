@@ -12,7 +12,7 @@ plugin API:
 ```bash
 curl -X POST http://localhost:8080/api/v1/plugins/install/github-release \
   -H 'content-type: application/json' \
-  -d '{"repo": "Sofronio/decaid-solobarista"}'
+  -d '{"repo": "decentespresso/decaid-solobarista"}'
 ```
 
 Then enable the plugin in Decaid. The device ID is

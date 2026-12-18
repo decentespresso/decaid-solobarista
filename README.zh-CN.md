@@ -12,7 +12,7 @@ Decaid 的 SOLO Barista **LSJ-001** BLE 秤插件。向 Decaid 提供重量和�
 ```bash
 curl -X POST http://localhost:8080/api/v1/plugins/install/github-release \
   -H 'content-type: application/json' \
-  -d '{"repo": "Sofronio/decaid-solobarista"}'
+  -d '{"repo": "decentespresso/decaid-solobarista"}'
 ```
 
 然后在 Decaid 里启用插件。设备 ID 为
